@@ -1,9 +1,0 @@
-python-telegram-bot[job-queue]==21.6
-openai==1.58.1
-SQLAlchemy==2.0.36
-pandas==2.2.3
-openpyxl==3.1.5
-streamlit==1.40.1
-python-dotenv==1.0.1
-tzdata==2024.2
-pytest==8.3.3

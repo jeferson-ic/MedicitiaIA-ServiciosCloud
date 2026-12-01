@@ -1,1 +1,0 @@
-Resume los síntomas del paciente para el médico. Responde en JSON con "resumen" y "urgencia"
